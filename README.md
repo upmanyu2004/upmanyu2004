@@ -19,6 +19,17 @@ I'm particularly interested in source-grounded GenAI applications, backend APIs,
 | [Voltly](https://github.com/upmanyu2004/Voltly) | Explainable EV recommendation prototype that ranks vehicles based on budget, range and usage. | JavaScript · Vite · Rule-based scoring |
 | [Gainly](https://github.com/upmanyu2004/Gainly) | Offline Android fitness tracking app, available as an early test release. | Android · Offline-first app design |
 
+## Freelance Projects
+
+### [Jain Scientific Industries · Interactive scientific catalogue](https://github.com/upmanyu2004/upmanyu2004/tree/main/freelance-projects/jain-scientific-industries)
+
+I built a 3D catalogue for lab buyers who order from multiple suppliers. They can open the book, compare equipment and request one quote for a whole lab. The public demo lets you try both the buyer and seller roles with sample data.
+
+<a href="https://github.com/upmanyu2004/upmanyu2004/tree/main/freelance-projects/jain-scientific-industries"><img src="https://raw.githubusercontent.com/upmanyu2004/upmanyu2004/main/freelance-projects/jain-scientific-industries/screenshots/home.jpg" alt="Jain Scientific Industries catalogue cover" width="48%"></a> <a href="https://github.com/upmanyu2004/upmanyu2004/tree/main/freelance-projects/jain-scientific-industries"><img src="https://raw.githubusercontent.com/upmanyu2004/upmanyu2004/main/freelance-projects/jain-scientific-industries/screenshots/reader.jpg" alt="Open product catalogue with clickable laboratory equipment" width="48%"></a>
+
+[Download the offline demo](https://github.com/upmanyu2004/upmanyu2004/raw/refs/heads/main/freelance-projects/jain-scientific-industries/catalogue-demo.zip) · [Case study and source code](https://github.com/upmanyu2004/upmanyu2004/tree/main/freelance-projects/jain-scientific-industries)  
+Unzip and open `catalogue.html` in your browser.
+
 ## Technical focus
 
 - **AI & data:** Python, machine learning, NLP, large language models, RAG, vector search, model evaluation
